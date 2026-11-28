@@ -10,8 +10,8 @@ namespace Tyuiu.KonevkaAS.Sprint2.Task3.V18
             Console.WriteLine("*********************************************************************************");
             Console.WriteLine("* Спринт #2                                                                     *");
             Console.WriteLine("* Тема: Создание итогового решения по спринту                                   *");
-            Console.WriteLine("*Задание #2                                                                     *");
-            Console.WriteLine("*Вариант #12                                                                    *");
+            Console.WriteLine("*Задание #3                                                                     *");
+            Console.WriteLine("*Вариант #18                                                                    *");
             Console.WriteLine("*Выполнил: Коневка Алексей Станиславович | ПИНб-26-1                            *");
             Console.WriteLine("*********************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                      *");
