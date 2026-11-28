@@ -1,5 +1,5 @@
 using Tyuiu.KonevkaAS.Sprint2.Task0.V25.Lib;
-namespace Tyuiu.KonevkaAS.Sprint2.Task0.V25.Task
+namespace Tyuiu.KonevkaAS.Sprint2.Task0.V25.Test
 {
     public class Tests
     {
