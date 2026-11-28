@@ -6,6 +6,7 @@ namespace Tyuiu.KonevkaAS.Sprint2.Task0.V25.Lib
         public bool[] GetCompareOperations(int x, int y)
         {
 
+
             bool[] res = new bool[6];
             res[0] = x == (y + 46);
             res[1] = x != y;
